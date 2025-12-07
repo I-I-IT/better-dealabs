@@ -1,0 +1,6 @@
+!Remove deals that aren't real deals, such as with ODR, Fidelity cards and so on. Terrible for privacy.
+ww.dealabs.com##article:has(strong[class="thread-title "]):has-text(/odr|carte (de )*fidélité/i)
+www.dealabs.com##article:has(strong[class="thread-title "]):has-text(/\(via \d{2,4}€ en bon(s)* d\'achat(s)*\)/i)
+!www.dealabs.com##article:has(strong[class="thread-title "]):has-text(/\[Client(s)* (Red By SFR|Sosh)\]/i)
+!Copy if you are client there
+www.dealabs.com##article:has(strong[class="thread-title "]):has-text(via iGraal)
