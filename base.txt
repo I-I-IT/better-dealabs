@@ -1,0 +1,5 @@
+www.dealabs.com##article[class="thread cept-thread-item thread--newCard thread--shadow thread--type-list imgFrame-container--scale thread--expired thread--deal"]
+www.dealabs.com##span[class="chip chip--type-expired chip--variant-outlined"]:upward(4)
+www.dealabs.com##section[data-t="newsletterWidget"]
+www.dealabs.com##span[class="overflow--wrap-off"]:has-text(/-\d+/):upward(7)
+!Negative degrees deals
